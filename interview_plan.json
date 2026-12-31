@@ -1,0 +1,267 @@
+{
+  "agent": "Agent 1 - Resume Scanner & Question Generator",
+  "state": "s_plan",
+  "extracted_resume": {
+    "candidate": {
+      "name": "Aryan Sharma",
+      "email": "aryan.sharma@gmail.com",
+      "phone": "+91-98765-43210",
+      "location": "Jaipur, Rajasthan, India",
+      "linkedin": "linkedin.com/in/aryan-sharma-dev",
+      "github": "github.com/aryan-sharma",
+      "portfolio": null
+    },
+    "education": [
+      {
+        "degree": "B.Tech",
+        "institution": "Poornima Institute of Engineering & Technology, Jaipur",
+        "field_of_study": "Computer Science & Engineering (AI & Machine Learning)",
+        "graduation_year": "2027",
+        "gpa_or_percentage": "8.4 / 10"
+      }
+    ],
+    "technical_skills": [
+      "Python",
+      "JavaScript",
+      "TypeScript",
+      "C++",
+      "SQL",
+      "React.js",
+      "Next.js",
+      "HTML5",
+      "CSS3",
+      "Tailwind CSS",
+      "FastAPI",
+      "Node.js",
+      "Express.js",
+      "REST APIs",
+      "WebSockets",
+      "LangChain",
+      "LangGraph",
+      "Scikit-learn",
+      "TensorFlow",
+      "Pandas",
+      "NumPy",
+      "OpenAI GPT APIs",
+      "Google Gemini API",
+      "Prompt Engineering",
+      "OpenCV",
+      "MediaPipe",
+      "YOLOv8",
+      "PostgreSQL",
+      "MongoDB",
+      "Redis",
+      "SQLite",
+      "Docker",
+      "Git",
+      "GitHub Actions",
+      "Vercel",
+      "Render",
+      "VS Code",
+      "Postman",
+      "Jupyter Notebook",
+      "Linux CLI"
+    ],
+    "work_experience": [
+      {
+        "company": "TechSeva Solutions Pvt. Ltd., Jaipur",
+        "role": "Machine Learning Intern",
+        "duration": "June 2025 – August 2025",
+        "responsibilities": [
+          "Built a customer churn prediction model using Random Forest and XGBoost achieving 91% accuracy.",
+          "Preprocessed and cleaned 500K+ rows of transactional data using Pandas.",
+          "Deployed the model as a REST API using FastAPI on Render cloud platform."
+        ],
+        "technologies_used": [
+          "Python",
+          "Scikit-learn",
+          "XGBoost",
+          "FastAPI",
+          "PostgreSQL",
+          "Docker"
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "title": "SkillSync – AI Resume Analyzer & Job Matcher",
+        "description": "Built a platform that parses uploaded resumes using GPT-4o to extract skills and experience, implements semantic job matching using pgvector embeddings with cosine similarity, and offers a skill gap analysis feature that recommends learning resources.",
+        "tech_stack": [
+          "Next.js 14",
+          "FastAPI",
+          "OpenAI GPT-4o",
+          "PostgreSQL",
+          "pgvector",
+          "Docker"
+        ],
+        "role": "Full Stack Developer & ML Engineer",
+        "key_outcomes": "Achieved 87% user satisfaction in beta testing with 200+ test users."
+      },
+      {
+        "title": "RealTalk – Real-time Chat Application with AI Moderation",
+        "description": "Built a real-time messaging system supporting concurrent WebSocket connections with automated toxic message moderation and horizontal scaling across multiple Node.js instances using Redis pub/sub.",
+        "tech_stack": [
+          "React",
+          "Node.js",
+          "Socket.io",
+          "Redis",
+          "MongoDB",
+          "OpenAI Moderation API"
+        ],
+        "role": "Backend Developer",
+        "key_outcomes": "Supported 500+ concurrent WebSocket connections and achieved 98% toxic message detection rate."
+      },
+      {
+        "title": "VisionTrack – Attendance System using Face Recognition",
+        "description": "Developed automated attendance marking using face detection with a dashboard for teachers showing daily/monthly attendance reports.",
+        "tech_stack": [
+          "Python",
+          "OpenCV",
+          "MediaPipe",
+          "FastAPI",
+          "SQLite",
+          "React"
+        ],
+        "role": "Computer Vision & Backend Engineer",
+        "key_outcomes": "Achieved 95% recognition accuracy under varied lighting conditions and processed/identified faces in under 200ms per frame."
+      }
+    ],
+    "certifications": [
+      "Machine Learning Specialization – DeepLearning.AI / Coursera (2024)",
+      "Full Stack Web Development Bootcamp – Udemy (2023)",
+      "Google Cloud Fundamentals: Core Infrastructure (2025)"
+    ],
+    "experience_level": "Fresher",
+    "strongest_domains": [
+      "Full Stack Development",
+      "Artificial Intelligence & Machine Learning",
+      "NLP & LLM Applications",
+      "Computer Vision",
+      "Backend Engineering"
+    ]
+  },
+  "interview_plan": {
+    "candidate_name": "Aryan Sharma",
+    "target_role": "Full Stack AI Engineer",
+    "experience_level": "Fresher",
+    "candidate_summary": "Aryan Sharma is a Computer Science undergraduate specializing in AI & ML with hands-on project experience in full-stack web development and AI applications. He has demonstrated technical breadth spanning Next.js/FastAPI full-stack development, LLM integration, pgvector semantic search, and real-time backend systems with Socket.io and Redis.",
+    "focus_areas": [
+      "Vector Databases & Semantic Search (pgvector)",
+      "LLM Integration & Context Management",
+      "Real-time Architectures & Scaling (WebSockets / Redis)",
+      "Machine Learning & Model API Deployment"
+    ],
+    "questions": [
+      {
+        "question_id": "Q1",
+        "category": "Conceptual / Technical Knowledge",
+        "question_text": "Can you explain how semantic vector search using embeddings differs from traditional relational keyword indexing (such as B-Trees or full-text search)? When implementing pgvector, what indexing method (e.g., IVFFlat vs. HNSW) would you choose for scalable similarity queries?",
+        "difficulty": "Easy",
+        "skill_being_tested": "Understanding of Vector Embeddings and Indexing",
+        "target_keywords": [
+          "embeddings",
+          "cosine similarity",
+          "HNSW index",
+          "semantic search",
+          "IVFFlat"
+        ],
+        "evaluation_rubric": "The candidate should clearly articulate that traditional B-Tree search matches exact scalar values or text tokens, while vector embeddings capture high-dimensional semantic meaning. They should mention cosine similarity or inner product for distance metrics, and compare HNSW (graph-based, higher recall/speed at memory cost) vs IVFFlat (inverted file index, lower memory but requires training/reindexing).",
+        "follow_up_question": "How do you handle updating high-dimensional vector embeddings when underlying document content changes frequently?",
+        "monaco_starter_code": null,
+        "estimated_time_minutes": 4
+      },
+      {
+        "question_id": "Q2",
+        "category": "Project Deep-Dive",
+        "question_text": "In your 'SkillSync' project, you used GPT-4o for parsing resumes and pgvector for semantic job matching. Walk me through the end-to-end data pipeline from the moment a user uploads a PDF resume to when top job matches are returned. How did you format the prompt for GPT-4o to ensure structured extraction?",
+        "difficulty": "Medium",
+        "skill_being_tested": "LLM Data Pipeline & Structured Output Engineering",
+        "target_keywords": [
+          "structured outputs",
+          "JSON schema",
+          "pgvector",
+          "embedding pipeline",
+          "FastAPI"
+        ],
+        "evaluation_rubric": "Candidate should explain: 1) File ingestion & text extraction from PDF, 2) Sending prompt with structured output constraints (like JSON Mode or Function Calling) to GPT-4o, 3) Generating embeddings via OpenAI embedding API for extracted skills, 4) Querying PostgreSQL using pgvector cosine distance operator (`<=>` or `<->`), and 5) Returning ordered results via FastAPI.",
+        "follow_up_question": "How did you benchmark the 87% user satisfaction metric, and how did you handle hallucinated skills during extraction?",
+        "monaco_starter_code": null,
+        "estimated_time_minutes": 5
+      },
+      {
+        "question_id": "Q3",
+        "category": "Think-Aloud Coding Challenge",
+        "question_text": "When building AI chatbots or prompt context managers, window management is critical to prevent exceeding model token limits. Write a Python function `manage_context_window` that takes a list of chat message dictionaries and a `max_tokens` limit, returning a pruned message history that stays within the limit while preserving the initial system prompt.",
+        "difficulty": "Medium",
+        "skill_being_tested": "Algorithmic Problem Solving & LLM Context Truncation",
+        "target_keywords": [
+          "sliding window",
+          "context window",
+          "system prompt preservation",
+          "token limit",
+          "time complexity"
+        ],
+        "evaluation_rubric": "The solution must correctly isolate and preserve the system prompt (if present) from eviction, iterate from newest to oldest conversation messages to accumulate token counts, ensure total tokens <= max_tokens, and maintain original chronological order of surviving messages.",
+        "follow_up_question": "How would you optimize this if token estimation requires calling an external tokenizer library like tiktoken across thousands of incoming requests per second?",
+        "monaco_starter_code": "def manage_context_window(messages: list[dict], max_tokens: int) -> list[dict]:\n    \"\"\"\n    Prunes conversation history to stay within max_tokens.\n    \n    Each message is a dict: {'role': 'system'|'user'|'assistant', 'content': str, 'tokens': int}\n    \n    Rules:\n    1. If a 'system' role message exists at index 0, it MUST be preserved.\n    2. Evict the oldest user/assistant messages first when total tokens exceed max_tokens.\n    3. Return surviving messages in original chronological order.\n    \"\"\"\n    # Write your solution here\n    pass\n",
+        "estimated_time_minutes": 8
+      },
+      {
+        "question_id": "Q4",
+        "category": "Project Deep-Dive",
+        "question_text": "In your 'RealTalk' project, you supported 500+ concurrent WebSocket connections with real-time toxic message moderation and multi-instance Node.js scaling via Redis pub/sub. How did you integrate OpenAI's Moderation API into the message delivery loop without causing noticeable chat latency for clean messages?",
+        "difficulty": "Medium",
+        "skill_being_tested": "Asynchronous Architecture & WebSocket Performance Optimization",
+        "target_keywords": [
+          "Redis pub/sub",
+          "asynchronous queue",
+          "optimistic UI",
+          "WebSocket broadcast",
+          "non-blocking"
+        ],
+        "evaluation_rubric": "A strong answer discusses non-blocking or asynchronous pattern strategies, such as optimistic delivery with rollbacks/deletion flags, fast local moderation regex coupled with async LLM checks, or Redis worker queues processing moderation off the socket event loop so chat message throughput remains high.",
+        "follow_up_question": "If Redis pub/sub experiences connection drops between instances, how do you prevent lost messages in real-time rooms?",
+        "monaco_starter_code": null,
+        "estimated_time_minutes": 5
+      },
+      {
+        "question_id": "Q5",
+        "category": "Behavioral / Situational",
+        "question_text": "During your ML internship at TechSeva Solutions, you deployed a churn prediction API with 91% accuracy. Suppose after deployment, model drift caused accuracy to drop to 72% because user behavior shifted post-product launch. How would you systematically diagnose this degradation, communicate the issue to stakeholders, and fix it?",
+        "difficulty": "Hard",
+        "skill_being_tested": "MLOps Lifecycle, Model Monitoring & Cross-Functional Communication",
+        "target_keywords": [
+          "data drift",
+          "concept drift",
+          "retraining pipeline",
+          "feature distribution",
+          "stakeholder communication"
+        ],
+        "evaluation_rubric": "The candidate should explain identifying data/concept drift by comparing training feature distributions vs real inference distributions (e.g., Kolmogorov-Smirnov test). They should outline retraining strategy with fresh data, establishing automated performance monitoring alerts, and clearly explaining business impacts and resolution timelines to non-technical stakeholders.",
+        "follow_up_question": "What fallback mechanisms would you implement while the model is being retrained?",
+        "monaco_starter_code": null,
+        "estimated_time_minutes": 4
+      },
+      {
+        "question_id": "Q6",
+        "category": "System Design",
+        "question_text": "Design an enterprise-grade Real-Time Document QA System (RAG Platform) that processes large PDF manuals (1,000+ pages), allows real-time streaming responses via AI, and serves thousands of active users concurrently. Cover ingestion pipeline, storage choice, retrieval strategy, and frontend streaming architecture.",
+        "difficulty": "Hard",
+        "skill_being_tested": "Full-Stack AI System Architecture & RAG Pipeline Design",
+        "target_keywords": [
+          "RAG architecture",
+          "chunking strategy",
+          "vector database",
+          "Server-Sent Events",
+          "background queue"
+        ],
+        "evaluation_rubric": "Candidate should detail: 1) Asynchronous ingestion worker (Celery/Redis) with document parsing & chunking (semantic/overlapping), 2) Vector DB selection (pgvector, Pinecone, Qdrant) with metadata filtering, 3) Hybrid search strategy (sparse keyword + dense vector search), 4) LLM context window assembly with re-ranking (Cohere/FlashRank), and 5) Frontend connection model using Server-Sent Events (SSE) or WebSockets for token streaming in Next.js.",
+        "follow_up_question": "How would you design a caching layer to avoid redundant LLM calls for frequently asked questions across different users?",
+        "monaco_starter_code": null,
+        "estimated_time_minutes": 8
+      }
+    ],
+    "total_estimated_time_minutes": 34,
+    "special_notes_for_evaluator": "Aryan is a strong fresher profile with solid hands-on experience in full-stack JavaScript/Python and modern LLM stack (pgvector, OpenAI APIs). Focus evaluation on his architectural clarity for streaming AI outputs, practical context management, and database query efficiency when scaling vector search."
+  }
+}

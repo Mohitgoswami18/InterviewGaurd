@@ -1,0 +1,82 @@
+Aryan Sharma
+Full Stack Developer & AI/ML Enthusiast
+Email: aryan.sharma@gmail.com | Phone: +91-98765-43210
+Location: Jaipur, Rajasthan, India
+LinkedIn: linkedin.com/in/aryan-sharma-dev | GitHub: github.com/aryan-sharma
+
+─────────────────────────────────────────────
+EDUCATION
+─────────────────────────────────────────────
+B.Tech in Computer Science & Engineering (AI & Machine Learning)
+Poornima Institute of Engineering & Technology, Jaipur
+Expected Graduation: May 2027 | Current CGPA: 8.4 / 10
+
+─────────────────────────────────────────────
+TECHNICAL SKILLS
+─────────────────────────────────────────────
+Languages        : Python, JavaScript, TypeScript, C++, SQL
+Frontend         : React.js, Next.js, HTML5, CSS3, Tailwind CSS
+Backend          : FastAPI, Node.js, Express.js, REST APIs, WebSockets
+AI / ML          : LangChain, LangGraph, Scikit-learn, TensorFlow, Pandas, NumPy
+NLP & LLMs       : OpenAI GPT APIs, Google Gemini API, Prompt Engineering
+Computer Vision  : OpenCV, MediaPipe, YOLOv8
+Databases        : PostgreSQL, MongoDB, Redis, SQLite
+Cloud & DevOps   : Docker, Git, GitHub Actions, Vercel, Render
+Tools            : VS Code, Postman, Jupyter Notebook, Linux CLI
+
+─────────────────────────────────────────────
+INTERNSHIP / WORK EXPERIENCE
+─────────────────────────────────────────────
+Machine Learning Intern | TechSeva Solutions Pvt. Ltd., Jaipur
+June 2025 – August 2025
+- Built a customer churn prediction model using Random Forest and XGBoost achieving 91% accuracy.
+- Preprocessed and cleaned 500K+ rows of transactional data using Pandas.
+- Deployed the model as a REST API using FastAPI on Render cloud platform.
+- Technologies: Python, Scikit-learn, XGBoost, FastAPI, PostgreSQL, Docker
+
+─────────────────────────────────────────────
+PROJECTS
+─────────────────────────────────────────────
+1. SkillSync – AI Resume Analyzer & Job Matcher
+   Tech Stack: Next.js 14, FastAPI, OpenAI GPT-4o, PostgreSQL, pgvector, Docker
+   Role: Full Stack Developer & ML Engineer
+   - Built a platform that parses uploaded resumes using GPT-4o to extract skills and experience.
+   - Implemented semantic job matching using pgvector embeddings with cosine similarity.
+   - Created a skill gap analysis feature that recommends learning resources.
+   - Achieved 87% user satisfaction in beta testing with 200+ test users.
+   - Deployed with Docker Compose; frontend on Vercel, backend on Render.
+
+2. RealTalk – Real-time Chat Application with AI Moderation
+   Tech Stack: React, Node.js, Socket.io, Redis, MongoDB, OpenAI Moderation API
+   Role: Backend Developer
+   - Built a real-time messaging system supporting 500+ concurrent WebSocket connections.
+   - Integrated OpenAI Moderation API to automatically flag toxic messages with 98% detection rate.
+   - Used Redis pub/sub for horizontal scaling across multiple Node.js instances.
+   - Implemented JWT-based authentication and refresh token rotation.
+
+3. VisionTrack – Attendance System using Face Recognition
+   Tech Stack: Python, OpenCV, MediaPipe, FastAPI, SQLite, React
+   Role: Computer Vision & Backend Engineer
+   - Developed automated attendance marking using face detection (MediaPipe Face Mesh).
+   - Achieved 95% recognition accuracy under varied lighting conditions.
+   - Built a dashboard for teachers showing daily/monthly attendance reports.
+   - Processes and identifies faces in under 200ms per frame.
+
+─────────────────────────────────────────────
+CERTIFICATIONS
+─────────────────────────────────────────────
+- Machine Learning Specialization – DeepLearning.AI / Coursera (2024)
+- Full Stack Web Development Bootcamp – Udemy (2023)
+- Google Cloud Fundamentals: Core Infrastructure (2025)
+
+─────────────────────────────────────────────
+ACHIEVEMENTS
+─────────────────────────────────────────────
+- 1st Place – Smart India Hackathon (Internal Round), 2025
+- Top 100 – HackWithInfy National Hackathon, 2024
+- 4-Star Python Developer – HackerRank
+
+─────────────────────────────────────────────
+HOBBIES & INTERESTS
+─────────────────────────────────────────────
+Open-source contribution | Competitive programming | Tech blogging | Chess

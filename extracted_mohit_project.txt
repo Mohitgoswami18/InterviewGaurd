@@ -1,0 +1,174 @@
+First Project Presentation (Final Year Project)
+1. Project Information
+Project Title: AI Powered – Interview Preparation and Guidance Platform
+Team Members: Mohit Goswami, Manish Pal, Rakshit Shekhawat, Mahi Singh
+Guide Name: Mr. Adarsh Tripathi
+Department: Computer Science and Engineering (AIML)
+Academic Year: 2026 - 2027
+2. Existing System (Literature Survey)
+Below is the literature survey table of five peer-reviewed, Scopus-indexed research papers published between 2025 and 2026, including detailed analysis of problem statements, models, key achievements, constraints, and identified research gaps 1:
+S. No.
+Paper Title
+Author(s)
+Year
+Problem Addressed
+Method / Algorithm Used
+Key Results
+Limitations
+Research Gap
+1
+Body Language and Speech Analysis Using Deep Learning for Enhanced Virtual Job Interviews 1
+Satheesh Kumar A., Naveena Devi S., Preetha R. & Subika K. V. 1
+2025 1
+Difficulty assessing candidate confidence and non-verbal cues (posture, gestures) in virtual job interviews.1
+Pose estimation (OpenPose, MediaPipe), CNNs (VGGFace, FaceNet), and Speech Analysis (MFCC, LSTM, BERT).1
+Body language analysis achieved 85-90% accuracy; Speech Sentiment reached 92%.1
+Highly sensitive to user hardware quality (low-res cameras/mics); misinterprets cultural differences in hand gestures.1
+Lacks an isolated, stateful security filter to block adversarial prompt injection exploits during evaluation.
+2
+CoMAI: A Collaborative Multi-Agent Framework for Robust and Equitable Interview Evaluation
+Gengxin Sun, Ruihao Yu, Liangyi Yin, Yunqi Yang, Bin Zhang & Zhiwei Xu
+2026
+Single-agent LLM systems are vulnerable to prompt manipulation, prompt injection, and subjective credential bias.
+Modular task-decomposition via Centralized Finite-State Controller (CFSC) with four agents (Question Gen, Security, Scoring, Summarization).
+CoMAI achieved 90.47% scoring accuracy and 100% protection against prompt-injection attacks.
+Completely ignores non-verbal behavioral cues, facial expressions, eye contact, and vocal features.
+Real-time multimodal (video/audio) fusion and active behavioral monitoring are not integrated.
+3
+Designing Conversational AI to Support Think-Aloud Practice in Technical Interview Preparation for CS Students
+Taufiq Daryanto, Sophia Stil, Xiaohan Ding, Daniel Manesh, Sang Won Lee, Tim Lee, Stephanie Lunn, Sarah Rodriguez, Chris Brown & Eugenia Rho
+2025
+Candidates struggle with the cognitively demanding "think-aloud" process (coding and explaining logic at the same time).
+Dual-interface workspace (Code Editor + Conversational LLM) evaluating logic across six phases of problem-solving.
+Verified that interactive two-way dialogue reduces cognitive load and improves reasoning articulation.
+Fails to capture non-verbal stress parameters (body posture, blink rates) or verify candidate security inputs.
+Absence of real-time speech-to-code alignment scoring paired with physical posture monitoring.
+4
+Conversate: Supporting Reflective Learning in Interview Practice Through Interactive Simulation and Dialogic Feedback
+Laura Moradbakhti, Dorian Peters, Jennifer K. Quint, Björn Schuller, Darren Cook & Rafael A. Calvo
+2025
+Static, post-interview scorecards act as "one-way" feedback, failing to provide interactive, dialogic self-reflection.
+Web interface featuring LLM simulation, automatic video annotation highlights on playbacks, and dialogic agents.
+Enhances realistic simulation via adaptive follow-up probing and reduces cognitive burden in self-evaluation.
+Primarily text-oriented; does not process high-frequency acoustic properties or body movement patterns.
+Lacks an automated joint calculation model combining audio, visual, and semantic metrics in real-time.
+5
+A Multimodal AI-Based Interview Assessment System Using Facial Emotion Recognition and Speech Confidence Analysis
+Prof. A. R. Bhuyar, Aniruddha Saraf, Charwak Bhonde, Rohit Hage, Shatayu Balapure & Vedant Khairkar
+2026
+Conventional mock systems evaluate only textual responses, overlooking emotional regulation and vocal confidence.
+CNN (FER-2013 dataset) for facial emotion tracking, acoustic feature classification, and NLP cosine keyword matching.
+Visual emotion tracking reached 53.98% validation accuracy while building comprehensive behavioral reports.
+The 2D-CNN is highly sensitive to head rotations, shifting camera angles, and ambient illumination.
+System does not feature stateful conversational management or secure agentic pipelines to prevent grading exploits.
+3. Proposed System
+Problem Statement
+Virtual interview preparation platforms often evaluate only textual or conceptual answers, ignoring critical non-verbal signals such as eye contact, physical posture, and vocal confidence. Furthermore, state-of-the-art conversational AI tools are highly vulnerable to system-prompt manipulation (prompt injection), are limited to passive "one-way" post-interview reports, and fail to teach the complex "think-aloud" process needed for coding interviews.
+Objectives
+Develop a Multimodal Feature Extraction Pipeline: Extract facial landmarks, eye gaze, head pose, body posture, and speech characteristics in real time.
+Establish Stateful Multi-Agent Orchestration: Use a Centralized Finite-State Controller (CFSC) via LangGraph to separate conversational management from secure evaluation.
+Ensure Security and Fairness: Deploy a dedicated Security Guard Agent to block adversarial prompt injection attempts and a resume-agnostic Scoring Agent to eliminate bias.
+Implement Think-Aloud Synchronization: Synchronize client-side code execution with Whisper speech-to-text transcriptions to coach candidates on verbalizing their logic.
+Proposed Solution
+The proposed system is an intelligent web-based interview preparation platform that performs secure multimodal assessment of technical interview candidates. During an interview, the platform simultaneously captures video, audio, coding activity, and spoken explanations. MediaPipe extracts facial landmarks, eye gaze, and body posture, while Librosa analyzes acoustic speech features and Whisper transcribes spoken responses. The transcribed speech, code submissions, and behavioral signals are processed through a stateful LangGraph-based multi-agent architecture consisting of a Conversation Manager, Security Guard Agent, Evaluation Agent, and Scoring Agent. The Security Guard Agent filters adversarial prompt injection attempts before evaluation, while the Evaluation Agent assesses semantic correctness and speech-to-code alignment. A multimodal scoring module combines visual, acoustic, semantic, and coding metrics into a unified performance score. After the interview, candidates receive interactive conversational feedback with timestamped annotations highlighting confidence fluctuations, posture issues, code reasoning gaps, and personalized recommendations for improvement
+Methodology/Algorithm
+The platform implements 5 primary Modules to analyze candidate data:
+Module 1: Multimodal Feature Extraction
+This is  the pipeline used for extracting different features of the candidate like audio, text, video.
+MediaPipe →  For Checking eye gaze, head pose, posture of the candidate.
+Librosa → For analysing pitch, pauses, speech rate of the candidate.
+Whisper → speech transcription
+Monaco Editor → coding events
+Module 2: Security Filtering
+Explain how every user response passes through the Security Guard Agent before reaching the evaluator.
+Example flow:
+Candidate
+↓
+Whisper
+↓
+Security
+↓
+Guard
+↓
+Conversation Manager
+↓
+Evaluation Agent
+Module 3. Acoustic Fluency Index ()
+Evaluates speech delivery by tracking pitch variance, average volume, and pauses during coding sessions:
+Where  is pitch variance,  is the mean intensity,  represents silence blocks greater than ,  is total response time, and  are scaling constants.
+Moduel 4. Weighted Late Fusion Score ()
+Combines text, visual, and vocal assessment streams into a single, balanced metric:
+Where ,  is semantic answer correctness, and  represents facial expression and posture stability.
+Module 5. Semantic Alignment Equation ()
+Measures answer correctness by calculating the cosine similarity of text embeddings and checking keyword density:
+Where  are high-dimensional sentence embeddings,  is the number of matching keywords,  is the required vocabulary density, and  balances conceptual understanding against technical vocabulary.
+Technology Stack
+Front-End: React 19, Next.js 16, Monaco Code Editor
+Authentication & Security: NextAuth, JSON Web Tokens
+Backend Server: WebSocket connections
+Agent Orchestration: LangGraph, Python FastAPI, Pydantic
+Foundation LLM & speech APIs: Google Gemini,  OpenAI Whisper
+Audio & Video Processing Libraries: MediaPipe SDK, OpenCV, Librosa Python library, PyTorch
+Database: PostgreSQL with pgvector extension for storing semantic embeddings
+System Workflow
+Authentication & Configuration: The candidate logs in, uploads their resume, and selects a targeted job profile.
+State Initiation: The system initializes the session using a LangGraph state machine, generating a custom question plan based on the candidate's resume.
+Media Acquisition: The browser records the candidate's video (1080p stream) and audio (PCM stream).
+Local Visual Processing: Client-side MediaPipe tracks  coordinate points on the face and body.1
+Multi-Agent Processing:
+Whisper API transcribes spoken answers into text.
+Security Guard Agent checks transcriptions for prompt-injection attacks.
+Scoring Agent evaluates the content using resume-agnostic rubrics.
+Question Gen Agent generates dynamic follow-up questions if key concepts are missing.
+Report Compile: The system runs late-fusion scoring equations to generate performance metrics.
+Dynamic Dashboard Delivery: Results are displayed on an interactive Next.js dashboard featuring synchronized video playbacks and step-by-step code analysis.
+Expected Output
+An interactive dashboard showing overall preparation metrics alongside recommended target goals.
+Continuous timeline graphs tracking confidence, eye contact, and emotional state over the course of the session.
+Direct feedback on the candidate's "think-aloud" performance, highlighting pauses or gaps between coding actions and verbal explanations.
+Detailed reports explaining how scores were calculated to ensure transparency and trust (Explainable AI).
+Advantages
+Adversarial Security: The front-line Security Guard Agent neutralizes malicious inputs, ensuring the scoring engine cannot be cheated.
+Dynamic Dialogic Probing: Replaces static post-test scorecards with realistic, back-and-forth conversational follow-ups.
+Enhanced Spatial Accuracy: Uses  skeletal coordinates (MediaPipe) rather than simple 2D facial images, improving robustness to pose variations compared with image-only approaches.
+Privacy Compliance: Processes coordinates locally on the client's device to reduce transmission of sensitive biometric information and supports privacy-preserving deployment.Future Scope
+Immersive VR Integration: Move the front-end interface into Virtual Reality environments to simulate high-pressure, physical boardrooms.1
+Enterprise ATS Connectivity: Connect candidate performance profiles directly with corporate Applicant Tracking Systems (ATS) for streamlined recruiter reviews.1
+Fine-Tuning Local Models: Transition from cloud APIs to locally hosted, small language models to run evaluations entirely on-premise.
+4. System Workflow
+Architecture Diagram
+State-Transition Flowchart
+Working Process (Step-by-Step)
+Handshake (): The client connection opens, authorizing system features through Clerk Auth.
+Planning (): The system processes the candidate's resume embeddings, setting up the custom question sequence.
+Prompting (): The AI avatar displays the interview question on the screen.
+Listening (): The client's webcam and microphone record gestures and speech, while the Monaco editor tracks typing sequences.
+Verification (): The Security Guard Agent screens transcriptions to detect prompt-injection attacks.
+Scoring (): The Scoring Agent evaluates answers using resume-agnostic rubrics. If scores fall below target thresholds, the platform triggers dynamic follow-up questions.
+Finalization (): Late-fusion scoring equations calculate final performance metrics and deliver feedback to the candidate's dashboard.
+5. Project Planning
+The development schedule is split across semesters VII and VIII to ensure a robust, production-ready system:
+Phase
+Expected Completion
+Literature Survey 1
+June 2026 – July 2026
+Requirement Analysis 1
+August 2026
+System Design 1
+September 2026
+Development (Phase 1: Feature Processing Engine) 1
+October 2026 – November 2026
+Development (Phase 2: Multi-Agent State Machine) 1
+December 2026 – January 2027
+Testing (Security Firewalls & Fusion Models) 1
+February 2027
+Documentation 1
+March 2027
+Final Demonstration 1
+April 2027 – May 2027
+6. References
+1S. Kumar A., N. Devi S., P. R. and S. K. V., "Body Language and Speech Analysis Using Deep Learning for Enhanced Virtual Job Interviews," In Proceedings of the 1st International Conference on Research and Development in Information, Communication, and Computing Technologies - ICRDICCT'25, SciTePress, 2025, pp. 219-225.
+1G. Sun, R. Yu, L. Yin, Y. Yang, B. Zhang, and Z. Xu, "CoMAI: A Collaborative Multi-Agent Framework for Robust and Equitable Interview Evaluation," arXiv preprint arXiv:2603.16215 [cs.MA], 2026.
+1T. Daryanto et al., "Designing Conversational AI to Support Think-Aloud Practice in Technical Interview Preparation for CS Students," In Proceedings of the IEEE/ACM International Conference on Visual Languages and Human-Centric Computing (VL/HCC 2025), 2025.
+**** L. Moradbakhti et al., "Conversate: Supporting Reflective Learning in Interview Practice Through Interactive Simulation and Dialogic Feedback," ResearchGate Publication ID: 384769782, 2025.
+**** A. R. Bhuyar, A. Saraf, C. Bhonde, R. Hage, S. Balapure, and V. Khairkar, "A Multimodal AI-Based Interview Assessment System Using Facial Emotion Recognition and Speech Confidence Analysis," Zenodo Publication Repository, DOI: 10.5281/zenodo.19359235, 2026.

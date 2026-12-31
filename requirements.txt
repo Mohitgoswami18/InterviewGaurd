@@ -1,0 +1,23 @@
+# ─────────────────────────────────────────────────────────────────
+#  requirements.txt
+#  Agent 1: Resume Scanner & Question Generation Agent
+#  Install with: pip install -r requirements.txt
+# ─────────────────────────────────────────────────────────────────
+
+# ── LangChain Core ────────────────────────────────────────────────
+langchain>=1.4.0
+langchain-core>=1.6.0
+langchain-community>=0.4.0
+
+# ── Google Gemini Integration (Foundation LLM per project tech stack) ──
+langchain-google-genai>=4.4.0
+
+# ── Document Parsers (Resume file loaders) ───────────────────────
+pypdf>=6.0.0           # PDF resume parsing
+python-docx>=1.1.0     # Word (.docx) resume parsing
+
+# ── Data Validation ───────────────────────────────────────────────
+pydantic>=2.0.0
+
+# ── Environment Variables ─────────────────────────────────────────
+python-dotenv>=1.0.0
